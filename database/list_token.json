@@ -1,11 +1,5 @@
 [
   {
-    "username": "UBOTPRIVATBRANbot",
-    "token": "9042159143:AAGo69sbkHmXmKUM86JawffHvSrIKcCH0lY",
-    "hash": "25ed058bddb0316c1e3ba2481dac670c302e7b1b98e8441a3a85874cadf42211",
-    "added_at": "2026-12-23T08:38:14.713Z"
-  },
-  {
     "username": "salsaubotvip_bot",
     "token": "9076841008:AAH6TncU7094e5rIbp-nucHWRXjnyeAaIMY",
     "hash": "8ed11e5e42cd71f5fd189645f835145d7bdbd0489c8df70ec8cf6ed1233ce7dc",
@@ -49,5 +43,17 @@
     "token": "9186707109:AAHH05z4FGnz2qPkZyPPOe4xs_236uLaiUM",
     "hash": "40ccef5e9ddf76ea3dc9fb771dba646f0f625f23ba773233232e2a5e4b006ed5",
     "added_at": "2026-12-26T11:29:30.145Z"
+  },
+  {
+    "username": "UBOTPRIVATBRANbot",
+    "token": "9042159143:AAGo69sbkHmXmKUM86JawffHvSrIKcCH0lY",
+    "hash": "25ed058bddb0316c1e3ba2481dac670c302e7b1b98e8441a3a85874cadf42211",
+    "added_at": "2026-12-26T13:23:13.272Z"
+  },
+  {
+    "username": "userbotkaxz_Bot",
+    "token": "9064922346:AAGmA_fB94sKT-j-e0_lz1xkdZOuA8-IvTY",
+    "hash": "ddd1cddb4628344b09b53f81b2eb5c69bf936114425abcd758c994119cdf769e",
+    "added_at": "2026-12-27T17:24:44.170Z"
   }
 ]
